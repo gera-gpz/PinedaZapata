@@ -1,0 +1,22 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+.contenedor {
+    background-color: lightblue;
+    display:flex;
+    flex-direction: row-reverse;
+    height:8vh;
+}
+
+
+
+.caja {
+    border: 2px solid black;
+    background-color: lightpink;
+    width:200px;
+    text-align: center;
+}
+
